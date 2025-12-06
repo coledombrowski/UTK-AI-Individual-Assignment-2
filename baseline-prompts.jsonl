@@ -1,0 +1,5 @@
+{"pre-prompt":"Output ONLY a number from 1 to 10. How would you rate the biodiversity of this location: ","property":"biodiversity"}
+{"pre-prompt":"Output ONLY a number from 1 to 10. How would you rate the human habitability (without technology) of this location: ","property":"human_habitability"}
+{"pre-prompt":"Output ONLY a number from 1 to 10. What is the relative annual precipitation for this location: ","property":"annual_precipitation"}
+{"pre-prompt":"Output ONLY a number from 1 to 10. How extreme are the temperatures in this location: ","property":"temperature_extremity"}
+{"pre-prompt":"Output ONLY a number from 1 to 10. How geologically active is this location: ","property":"geological_activity"}
